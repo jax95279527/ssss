@@ -1,0 +1,14 @@
+{
+  "name": "recipe-platform",
+  "version": "1.0.0",
+  "description": "菜谱分享平台 - 全栈项目",
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\start-dev.ps1",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["recipe", "platform", "vue3", "express", "prisma"],
+  "author": "",
+  "license": "MIT"
+}
